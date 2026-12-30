@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live Free Cam — Scopri migliaia di dirette streaming gratuite</title>
+<meta name="description" content="Watch live broadcasts from creators for free. HD-quality streaming.">
+<meta name="theme-color" content="#000000">
+
+<!-- Static social metadata: update absolute URLs when changing domain. -->
+<link rel="canonical" href="https://live.nighchat.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Webcam dal vivo">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://live.nighchat.com/">
+<meta property="og:title" content="Live Free Cam — Scopri dirette streaming gratuite">
+<meta property="og:description" content="Esplora le trasmissioni dei creator. Scopri un mondo di dirette streaming.">
+<meta property="og:image" content="https://live.nighchat.com/assets/img/share-preview.png">
+<meta property="og:image:secure_url" content="https://live.nighchat.com/assets/img/share-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Live Free Cam — Scopri un mondo di dirette streaming">
+<meta name="twitter:card" content="immagine_riassunto_grande">
+<meta name="twitter:title" content="Live Free Cam — Scopri dirette streaming gratuite">
+<meta name="twitter:description" content="Esplora le trasmissioni dei creator. Scopri un mondo di dirette streaming.">
+<meta name="twitter:image" content="https://live.nighchat.com/assets/img/share-preview.png">
+<meta name="twitter:image:alt" content="Live Free Cam — Scopri un mondo di dirette streaming">
+
+<!-- Preconnect for faster font load -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Minimal, permissive CSP: same-origin assets + Google Fonts only -->
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; script-src 'self'; connect-src 'self';">
+</head>
+<body>
+<a href="#main" class="skip-link">Vai al contenuto</a>
+
+<main id="main">
+  <section class="hero" aria-label="Presentazione in diretta streaming">
+
+    <!-- Simulated grid of live camera feeds (ambient background) -->
+    <div class="cam-grid" id="cam-grid" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <!-- Realtime status pill -->
+    <div class="status-bar" role="status" aria-live="polite">
+      <span class="status-bar__live">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-i18n="live_now">IN DIRETTA ORA</span>
+      </span>
+      <span class="status-bar__sep" aria-hidden="true"></span>
+      <span class="status-bar__count">
+        <strong id="status-viewer-count">8,421</strong>
+        <span data-i18n="watching_now">sto guardando ora</span>
+      </span>
+    </div>
+
+    <!-- Language switcher -->
+    <div class="lang-switch">
+      <label for="lang-select" class="sr-only">Language</label>
+      <select id="lang-select" aria-label="Select language"></select>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="eyebrow">LIVE FREE CAM</span></p>
+
+      <h1 class="hero__title">
+        <span class="line1" data-i18n="headline_line1">Scopri migliaia di</span>
+        <span class="line2" data-i18n="headline_line2">Dirette streaming gratuite</span>
+      </h1>
+
+      <p class="hero__desc" data-i18n="description">
+        Guarda gratuitamente le dirette dei creator. Streaming in qualità HD.
+      </p>
+
+      <button type="button" class="cta-btn" id="watch-now-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <span data-i18n="cta">GUARDA ORA</span>
+      </button>
+
+      <div class="hero__features">
+        <span data-i18n="feature_hd">Streaming in HD</span>
+        <span data-i18n="feature_free">100% gratuito</span>
+        <span data-i18n="feature_signup">Registrati e verifica la tua email</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span data-i18n="scroll_hint">Scorri per esplorare</span>
+      <span class="scroll-cue__mouse"></span>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/counter.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
